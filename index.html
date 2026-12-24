@@ -1,1 +1,370 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Sahil Automation Studio builds practical workflow automation solutions using n8n, Python and AI.">
+
+  <meta name="theme-color" content="#0b1120">
+
+  <title>Sahil Automation Studio | AI & Automation</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #f1f5f9;
+      line-height: 1.7;
+    }
+
+    header {
+      min-height: 80px;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #263247;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+      color: #38bdf8;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      min-height: 520px;
+      padding: 120px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background:
+        radial-gradient(
+          circle at 80% 30%,
+          #12314b 0,
+          #0b1120 45%
+        );
+    }
+
+    .tag {
+      color: #38bdf8;
+      font-size: 13px;
+      letter-spacing: 3px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 68px);
+      line-height: 1.15;
+      max-width: 800px;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      color: #94a3b8;
+      font-size: 18px;
+      max-width: 620px;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      width: fit-content;
+      padding: 13px 25px;
+      background: #0284c7;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: #0369a1;
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .section-intro {
+      color: #94a3b8;
+      margin-bottom: 35px;
+      max-width: 650px;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+    }
+
+    .item {
+      background: #151f32;
+      border: 1px solid #263247;
+      padding: 28px;
+      border-radius: 12px;
+      transition: transform 0.2s;
+    }
+
+    .item:hover {
+      transform: translateY(-4px);
+      border-color: #38bdf8;
+    }
+
+    .item h3 {
+      color: #38bdf8;
+      margin-bottom: 12px;
+      font-size: 19px;
+    }
+
+    .item p {
+      color: #aab7c8;
+      font-size: 15px;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 12px;
+      color: #fbbf24;
+      border: 1px solid #854d0e;
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    .about {
+      background: #101a2b;
+    }
+
+    .about p {
+      color: #aab7c8;
+      max-width: 750px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: #94a3b8;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      padding: 28px 8%;
+      text-align: center;
+      border-top: 1px solid #263247;
+      color: #64748b;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      nav {
+        gap: 15px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 85px 7%;
+        min-height: 450px;
+      }
+
+      section {
+        padding: 60px 7%;
+      }
+
+      h2 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">SAHIL AUTOMATION</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="tag">AI • Automation • Technology</div>
+
+      <h1>
+        Automate Your Work.
+        <br>
+        <span>Focus on Growth.</span>
+      </h1>
+
+      <p>
+        Building practical workflow automation solutions
+        using n8n, Python and AI.
+        Helping businesses simplify repetitive tasks
+        and improve their processes.
+      </p>
+
+      <a href="#projects" class="button">
+        Explore Our Projects
+      </a>
+
+    </section>
+
+    <section id="services">
+
+      <h2>Our Services</h2>
+
+      <p class="section-intro">
+        Practical technology solutions focused on
+        automation, data processing and AI.
+      </p>
+
+      <div class="grid">
+
+        <div class="item">
+          <h3>Workflow Automation</h3>
+          <p>
+            Automating repetitive tasks and connecting
+            business processes using workflow tools.
+          </p>
+        </div>
+
+        <div class="item">
+          <h3>Python Solutions</h3>
+          <p>
+            Data processing, validation and quality
+            control solutions using Python.
+          </p>
+        </div>
+
+        <div class="item">
+          <h3>AI Data Services</h3>
+          <p>
+            Language data support for Pashto,
+            Dari and Urdu AI projects.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="projects">
+
+      <h2>Our Projects</h2>
+
+      <p class="section-intro">
+        Building and testing practical technology projects.
+      </p>
+
+      <div class="grid">
+
+        <div class="item">
+          <h3>Workflow QA Platform</h3>
+
+          <p>
+            A project combining n8n and Python
+            to test workflow inputs, validate data
+            and identify potential errors.
+          </p>
+
+          <span class="status">
+            In Progress
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about" id="about">
+
+      <h2>About Sahil Automation Studio</h2>
+
+      <p>
+        Sahil Automation Studio focuses on practical
+        automation, reliable workflows and useful
+        AI-powered solutions.
+
+        Our goal is to make technology more useful
+        by simplifying complex and repetitive tasks.
+      </p>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+      <h2>Let's Build Something Useful</h2>
+
+      <p>
+        Interested in automation, AI or technology projects?
+      </p>
+
+      <a href="#home" class="button">
+        Back to Top
+      </a>
+
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Sahil Automation Studio.
+    All rights reserved.
+  </footer>
+
+</body>
+</html>

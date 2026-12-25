@@ -59,3 +59,40 @@ p{color:var(--muted)}.lead{font-size:clamp(17px,1.45vw,20px);color:#53625d;max-w
 @media(max-width:1080px){.wrap{width:calc(100% - 52px)}.brand-logo{width:180px}.links{gap:10px;font-size:9px}.nav{gap:15px}}
 @media(max-width:760px){.wrap{width:calc(100% - 38px)}.nav{min-height:74px}.brand-logo{width:172px}.links{top:74px;background:#f3f5f1}.home-hero{padding:48px 0 25px;min-height:unset}.home-hero:before{inset:54% 0 0;clip-path:polygon(0 6%,100% 0,100% 100%,0 100%)}.hero-layout{grid-template-columns:1fr}.hero-copy{padding:12px 0 0}.hero-copy h1{font-size:clamp(49px,12vw,72px)}.hero-art{margin:-4px -22px -8px}.hero-art img{max-width:560px;margin:auto}.hero-index{margin-top:26px}.section{padding:72px 0}.section-intro{display:block}.grid,.grid.two,.split,.steps,.feature-split{grid-template-columns:1fr;gap:14px}.card{min-height:unset;padding:25px}.feature-visual{min-height:330px;padding:24px}.band{padding:30px 24px}.service-hero{padding:64px 0}.service-hero-grid{grid-template-columns:1fr}.hero-stamp{min-height:300px}.service-ribbon{grid-template-columns:1fr}.service-ribbon div{border-right:0;border-bottom:1px solid #cbd7ce;padding:14px 20px}.manifesto{padding:54px 0}.manifesto .wrap{grid-template-columns:1fr;gap:14px}.work-grid{grid-template-columns:1fr}.work-tile.large{grid-row:auto;min-height:460px}.work-tile{min-height:300px}.language-specimen{grid-template-columns:1fr 1fr;gap:8px}.specimen{padding:20px;min-height:135px}.about-quote{padding:28px}.contact-panel{padding:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+
+/* Revised brand direction — no yellow/lime accents */
+:root{--paper:#f4f6f8;--white:#ffffff;--ink:#111c2c;--muted:#627084;--line:#dce3eb;--blue:#3157d5;--blue2:#2444b3;--lime:#3157d5;--orange:#3157d5;--dark:#0d1728;--max:1320px;--mono:'DM Mono',monospace;--sans:'Manrope',Arial,sans-serif;--serif:Georgia,serif}
+body{background:#f4f6f8;color:#111c2c}
+.header{background:#f4f6f8ed;border-bottom-color:#dce3eb}
+.links .active{color:#3157d5}.links a:last-child{background:#3157d5;color:white}.links a:last-child:hover{background:#2444b3}
+h1 em,h2 em{color:#5275dc}
+.eyebrow,.kicker{color:#3157d5}.eyebrow:before{background:#3157d5}
+.btn{background:#3157d5;border-color:#3157d5}.btn:hover{background:#2444b3;border-color:#2444b3}
+.btn.alt:hover{border-color:#3157d5;color:#3157d5}
+.home-hero{background:#0d1728;color:#f6f8fc}
+.home-hero:before{background:linear-gradient(135deg,#1b2b48,#152d4b);clip-path:polygon(10% 0,100% 0,100% 100%,0 100%);opacity:1}
+.home-hero:after{color:#7f9aff99}
+.home-hero .eyebrow{color:#9cb2ff}.home-hero .eyebrow:before{background:#6e8df5}
+.hero-copy h1{color:#f6f8fc}.hero-copy h1 em{color:#86a0ff}.hero-copy .lead{color:#c0cada}
+.hero-index{color:#a8b4c7}.hero-index:before{background:#6e8df5}
+.ticker{background:#e8edf5;color:#1d2b40}.ticker b{color:#3157d5}
+.section{padding:108px 0}.altbg,.soft-section{background:#eaf0f7;border-color:#dce3eb}
+.card,.panel{background:#fff;border-color:#dce3eb;border-radius:8px}
+.card:before{background:#3157d5}.card:hover{border-color:#9fb4f0;box-shadow:0 18px 44px #132b5514}
+.ico{background:#eaf0ff;color:#3157d5;border-radius:9px}
+.tag,.status{color:#3157d5}.status{color:#8c5d3a}.status:before{background:#d79a64}
+.feature-visual{background:#142b49;border-radius:9px}.feature-visual:before{border-color:#8da7e955;box-shadow:0 0 0 35px #8da7e910,0 0 0 75px #8da7e908}
+.node{background:#203c63;border-color:#5675a4;border-radius:7px}.node-no{color:#9cb2ff}.node small{color:#d3def1}
+.band{background:#e6edff;border:1px solid #c9d6f8;border-radius:9px}.band h2{color:#142444}.band p{color:#52617b}.band .btn{background:#3157d5;border-color:#3157d5}
+.service-hero,.pagehero,.hero{background:#eaf0f7;border-bottom-color:#dce3eb}
+.hero-stamp{background:#142b49;border-radius:9px}.stamp-core em{color:#9cb2ff}
+.service-ribbon{background:#e8edf5;border-color:#d7e0eb}.service-ribbon div{border-color:#d7e0eb}.service-ribbon b{color:#3157d5}
+.manifesto{background:#0d1728;color:#f4f6fb}.manifesto h2{color:#f4f6fb}.manifesto h2 em{color:#91a9ff}
+.work-tile{border-radius:8px}.work-tile.large{background:#19345a}.work-tile.dark{background:#101d32}.work-tile.lime{background:#e7edfa;color:#14213a}
+.language-specimen .specimen{border-radius:8px}.specimen:nth-child(1),.specimen:nth-child(2),.specimen:nth-child(3){background:#e5ebf5;color:#15233a}.specimen:nth-child(4){background:#3157d5;color:white}
+.about-quote{background:#e6edff;border-radius:9px;color:#14213a}.about-quote small{color:#536481}
+.contact-panel{background:#142b49;border-radius:9px}.contact-panel .kicker,.contact-panel a{color:#a7bbff}
+.contactlist a{border-radius:7px;border-color:#dce3eb}.notice{background:#eef2f8;border-color:#3157d5;border-radius:6px}
+.footer{background:#0d1728}.footer .brand-logo{filter:brightness(0) invert(1)}
+@media(max-width:760px){.links{background:#f4f6f8}.home-hero:before{background:linear-gradient(150deg,#1b2b48,#152d4b)}}

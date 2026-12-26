@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shinwari15099-sketch.github.io/SAHIL-automation-studio/sitemap.xml
